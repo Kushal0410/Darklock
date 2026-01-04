@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Secure Encrypt & Decrypt</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav>
+    <button class="encrypt-btn" onclick="showEncrypt()">Encrypt</button>
+    <button class="decrypt-btn" onclick="showDecrypt()">Decrypt</button>
+  </nav>
+
+  <!-- Encrypt Page -->
+  <div id="encryptPage" class="container">
+    <h2>Encrypt Message</h2>
+    <textarea id="plainText" rows="4" placeholder="Enter message"></textarea>
+    <input type="password" id="encKey" placeholder="Secret key" />
+    <button class="action encrypt-btn" onclick="encryptMessage()">Encrypt</button>
+    <textarea id="encryptedResult" rows="4" placeholder="Encrypted text"></textarea>
+    <button class="action copy-btn" onclick="copyText('encryptedResult')">Copy Encrypted</button>
+  </div>
+
+  <!-- Decrypt Page -->
+  <div id="decryptPage" class="container hidden">
+    <h2>Decrypt Message</h2>
+    <textarea id="encryptedText" rows="4" placeholder="Paste encrypted text"></textarea>
+    <input type="password" id="decKey" placeholder="Secret key" />
+    <button class="action decrypt-btn" onclick="decryptMessage()">Decrypt</button>
+    <textarea id="decryptedResult" rows="4" placeholder="Decrypted message"></textarea>
+    <button class="action copy-btn" onclick="copyText('decryptedResult')">Copy Message</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
